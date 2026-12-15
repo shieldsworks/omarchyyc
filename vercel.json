@@ -1,4 +1,10 @@
 {
   "cleanUrls": true,
-  "trailingSlash": false
+  "trailingSlash": false,
+  "redirects": [
+    { "source": "/:path+", "destination": "/", "permanent": false }
+  ],
+  "headers": [
+    { "source": "/", "headers": [{ "key": "X-Robots-Tag", "value": "noindex" }] }
+  ]
 }
